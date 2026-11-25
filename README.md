@@ -6,6 +6,12 @@
 
 [下载 Skill ZIP](https://github.com/tangchengjiao/image-to-layered-psd/releases/latest/download/image-to-layered-psd-v1.0.0.zip) · [版本发布页](https://github.com/tangchengjiao/image-to-layered-psd/releases) · [安装指南](docs/INSTALL.md) · [使用教程](docs/USAGE.md) · [实现接入](docs/IMPLEMENTATION.md)
 
+## 开源许可
+
+本仓库发布的自有 Skill 定义、参考文档和接入说明采用 [Apache License 2.0](./LICENSE)，允许修改、二次开发、分发和商用。分发软件或衍生作品时，请随附许可证、保留适用的版权和署名声明，并在修改过的文件中注明变更。
+
+接入使用的外部程序、模型和素材遵循各自的授权。
+
 ## 这套 Skill 规定了什么
 
 | 环节 | 目标 |
